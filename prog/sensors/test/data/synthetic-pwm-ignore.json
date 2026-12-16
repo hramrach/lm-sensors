@@ -19,8 +19,8 @@
     },
     "humidity1": {
       "input": {
-        "quantity": "voltage",
-        "unit": "V",
+        "quantity": "humidity",
+        "unit": "%RH",
         "value": 45.2
       }
     },
