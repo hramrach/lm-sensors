@@ -29,6 +29,11 @@
         "quantity": "voltage",
         "unit": "V",
         "value": 1
+      },
+      "max": {
+        "quantity": "voltage",
+        "unit": "V",
+        "value": 1.5
       }
     },
     "pwm1": {
